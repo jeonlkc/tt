@@ -1,0 +1,17 @@
+{
+  "ver": 1.0,
+  "se": {
+    "25": { "url": "voice_01_chii.wav" },
+    "26": { "url": "voice_01_pon.wav" },
+    "27": { "url": "voice_01_kan.wav" },
+    "28": { "url": "voice_01_reach.wav" },
+    "29": { "url": "voice_01_ron.wav" },
+    "30": { "url": "voice_01_tsumo.wav" },
+    "31": { "url": "voice_01_chii.wav" },
+    "32": { "url": "voice_01_pon.wav" },
+    "33": { "url": "voice_01_kan.wav" },
+    "34": { "url": "voice_01_reach.wav" },
+    "35": { "url": "voice_01_ron.wav" },
+    "36": { "url": "voice_01_tsumo.wav" }
+  }
+}
